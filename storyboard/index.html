@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Storyboard CV vidéo</title>
+<meta name="claude:search" content="Storyboard d'un CV vidéo en motion design au format vertical, avec un avatar 3D animé qui présente un parcours, des chiffres clés, des projets et des compétences. Chaque plan a une vignette dessinée, son timing, la voix off, l'animation et le son. Ressemble à une planche de storyboard ou un découpage technique de vidéo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=DM+Sans:opsz,wght@9..40,400;9..40,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#F4F0DD,#1C1A22);--card:light-dark(#fffdf5,#26232e);--ink:light-dark(#1C1A22,#F4F0DD);--soft:light-dark(#5b5866,#b9b4c6);
+--lav:#A88AED;--cel:#A6C261;--line:light-dark(#e2dcc4,#3a3645);--vid:#F8EDDC;--vink:#1C1A22}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5.5vw,52px);font-weight:800}
+h2{font-size:clamp(26px,3.6vw,36px);font-weight:800;margin-bottom:18px}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:auto}
+/* hero */
+.hero{background:var(--lav);color:#1C1A22}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero p{font-size:18px;max-width:60ch}
+.hero img{width:100%;max-width:400px;border-radius:28px;display:block;margin-inline:auto;box-shadow:0 18px 0 #1C1A22}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.facts span{background:#F4F0DD;border-radius:999px;padding:8px 16px;font-weight:600}
+.facts b{font-family:Outfit;font-size:20px;margin-right:6px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero img{max-width:260px}}
+/* timeline */
+.tl{display:flex;height:58px;border-radius:14px;overflow:hidden;margin-top:6px}
+.tl a{display:flex;align-items:flex-end;padding:6px 8px;color:#1C1A22;text-decoration:none;font:600 13px Outfit;border-right:2px solid var(--bg);overflow:hidden;white-space:nowrap}
+.tl a:nth-child(3n+1){background:var(--lav)}.tl a:nth-child(3n+2){background:var(--cel)}.tl a:nth-child(3n){background:#e9dcc2}
+.ticks{display:flex;justify-content:space-between;color:var(--soft);font-size:13px;margin-top:6px}
+/* plans */
+.plans{display:grid;gap:22px}
+.plan{display:grid;grid-template-columns:minmax(150px,230px) minmax(0,1fr);gap:clamp(16px,3vw,32px);background:var(--card);border-radius:24px;padding:clamp(14px,2.4vw,26px);scroll-margin-top:20px}
+.plan h3{font-size:26px;font-weight:800}
+.tc{display:inline-block;font:600 14px Outfit;background:var(--cel);color:#1C1A22;border-radius:999px;padding:3px 12px;margin-bottom:8px}
+.vo{font-size:19px;line-height:1.4;font-family:Outfit;font-weight:600;border-left:5px solid var(--lav);padding:4px 0 4px 14px;margin:14px 0}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:0}
+dt{font-weight:600}dd{margin:0;color:var(--soft)}
+@media(max-width:620px){.plan{grid-template-columns:1fr}.v{max-width:240px;margin-inline:auto}dl{grid-template-columns:1fr}dd{margin-bottom:6px}}
+/* vignettes : la vidéo reste claire dans les deux thèmes */
+.v{position:relative;aspect-ratio:9/16;background:var(--vid);border-radius:18px;overflow:hidden;color:var(--vink);font-family:Outfit;border:3px solid #1C1A22;width:100%}
+.v img{position:absolute;object-fit:cover}
+.full{width:100%;bottom:0;left:0;height:62%}
+.low{width:80%;left:10%;bottom:0;height:46%}
+.mini{width:42%;right:4%;bottom:0;height:30%}
+.v .t{position:absolute;left:8%;right:8%;font-weight:800;line-height:1.02}
+.v .k{position:absolute;font-weight:800;border-radius:12px;padding:4px 8px;font-size:13px}
+.L{background:var(--lav)}.C{background:var(--cel)}.W{background:#fff}.D{background:#1C1A22;color:#F4F0DD}
+.v .bar{position:absolute;left:0;right:0;height:9%;display:flex;align-items:center;gap:10px;white-space:nowrap;font-size:11px;font-weight:600;overflow:hidden;padding-inline:6px}
+.v .phone{position:absolute;border:3px solid #1C1A22;border-radius:12px;background:#fff}
+.v .sc{position:absolute;border-radius:8px}
+/* notes */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.box{background:var(--card);border-radius:22px;padding:22px}
+.box h3{font-size:22px;margin-bottom:10px}
+.box ul{margin:0;padding-left:20px}.box li{margin-bottom:6px}
+.poses{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.poses span{background:var(--lav);color:#1C1A22;border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
+.q li{margin-bottom:10px}
+footer{color:var(--soft);font-size:14px}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap">
+  <div>
+   <h1>Storyboard du CV vidéo de Laurence Payet</h1>
+   <p>Un CV vidéo en motion design où mon avatar 3D raconte mon parcours en 72 secondes : qui je suis, mes chiffres, les marques que je pilote, mes projets web et IA, puis un appel à me contacter.</p>
+   <div class="facts">
+    <span><b>72 s</b>durée</span>
+    <span><b>9:16</b>vertical 1080×1920</span>
+    <span><b>10</b>plans</span>
+    <span><b>1 voix</b>à la 1ʳᵉ personne</span>
+   </div>
+  </div>
+  <img src="avatar.jpg" alt="Avatar 3D de Laurence : carré brun ondulé, t-shirt noir, écouteurs, ordinateur rose dans les mains">
+ </div>
+</header>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Le déroulé en un coup d'œil</h2>
+  <div class="tl" id="tl"></div>
+  <div class="ticks"><span>0:00</span><span>0:18</span><span>0:36</span><span>0:54</span><span>1:12</span></div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>Les plans</h2>
+  <div class="plans" id="plans"></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Pour passer à la production</h2>
+  <div class="grid">
+   <div class="box">
+    <h3>Poses de l'avatar à générer</h3>
+    <p style="margin:0">À partir du premier avatar, chaque pose sert de point de départ à un court clip animé (image vers vidéo), puis est détourée pour être posée dans les scènes Remotion.</p>
+    <div class="poses"><span>Salut de la main</span><span>Bras croisés, sourire</span><span>Main qui désigne</span><span>Ordi tenu, écran vers nous</span><span>Téléphone en main</span><span>Réfléchit, main au menton</span><span>Pouce levé</span><span>Clin d'œil</span></div>
+   </div>
+   <div class="box">
+    <h3>Son</h3>
+    <ul>
+     <li>Voix off : la tienne, enregistrée au téléphone dans une pièce calme, ou ta voix clonée.</li>
+     <li>Musique pop légère, 110 à 120 BPM, baissée sous la voix.</li>
+     <li>Les effets « pop », « whoosh » et « impact » de la vidéo actuelle sont réutilisables.</li>
+     <li>Sous-titres incrustés en gros : beaucoup regardent sans le son.</li>
+    </ul>
+   </div>
+   <div class="box">
+    <h3>Style visuel</h3>
+    <ul>
+     <li>Palette de ton CV : beige, lavande, céleri et encre.</li>
+     <li>Fonds clairs uniquement, comme dans la vidéo d'intro.</li>
+     <li>Typo Outfit en gros mots qui claquent, une idée par écran.</li>
+     <li>Transitions balayage et glissement, déjà en place dans le projet Remotion.</li>
+    </ul>
+   </div>
+  </div>
+
+  <div class="box" style="margin-top:20px">
+   <h3>À valider avant de produire</h3>
+   <ul class="q">
+    <li><b>Le chiffre de 30 %.</b> Le CV dit « contribution mesurée au chiffre d'affaires via les actions marketing (±30 %) ». La voix off dit « environ 30 % » : confirme la formulation exacte que tu veux assumer à l'oral.</li>
+    <li><b>Le nombre de marques.</b> Le compteur du CV affiche 5+, mais tu en listes 6. Le storyboard dit « 6 marques » : choisis l'un ou l'autre.</li>
+    <li><b>La cible.</b> Si la vidéo vise une offre précise, le plan final peut nommer le poste recherché.</li>
+    <li><b>Les visuels réels</b> à intégrer : captures de dimexoi.fr et raumplus.re, écrans de Mama Milk, visuels IA de la chaise JAYA, posts Meta.</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<footer class="band" style="padding-top:0"><div class="wrap">Les vignettes sont des esquisses de mise en page, pas le rendu final.</div></footer>
+
+<script>
+{
+const A='<img src="avatar.jpg" alt="" class="';
+const plans=[
+ {id:'p1',t:'Salut !',s:0,e:4,
+  v:A+'full">'+'<div class="t" style="top:12%;font-size:30px">Salut !</div><div class="k L" style="top:27%;left:8%">moi c\'est Laurence</div>',
+  vo:'« Salut ! Moi c\'est Laurence. »',
+  ecran:'Fond beige. L\'avatar monte du bas de l\'écran et fait un signe de la main. « Salut ! » s\'écrit en gros au-dessus.',
+  anim:'Rebond de l\'avatar (ressort), lettres qui tombent une par une, étiquette lavande qui glisse depuis la gauche.',
+  son:'Pop à l\'apparition, démarrage de la musique.'},
+ {id:'p2',t:'Qui je suis',s:4,e:10,
+  v:A+'low">'+'<div class="t" style="top:8%;font-size:22px">Responsable marketing</div><div class="k D" style="top:24%;left:8%">DIMEXOI · Groupe ALDAM</div><div class="k C" style="top:33%;left:8%">La Réunion</div>',
+  vo:'« Je suis responsable marketing chez DIMEXOI, au sein du groupe ALDAM, à La Réunion. »',
+  ecran:'Avatar en bas, bras croisés. Au-dessus, le titre du poste, puis deux étiquettes : l\'entreprise et La Réunion.',
+  anim:'Le titre se tape lettre à lettre, les étiquettes tombent en cascade, une petite épingle de carte rebondit sur « La Réunion ».',
+  son:'Petits pops sur chaque étiquette.'},
+ {id:'p3',t:'Les chiffres',s:10,e:20,
+  v:'<div class="t" style="top:8%;font-size:58px">7 ans</div><div class="k L" style="top:28%;left:8%;font-size:20px">6 marques</div><div class="k C" style="top:39%;left:8%;font-size:20px">≈ 30 % du CA</div><div class="k W" style="top:50%;left:8%;font-size:20px">5+ sites &amp; apps</div>'+A+'mini">',
+  vo:'« En 7 ans, j\'ai piloté la communication de 6 marques, en totale autonomie, avec une contribution mesurée d\'environ 30 % au chiffre d\'affaires. »',
+  ecran:'Gros compteur « 7 ans », puis trois pastilles de chiffres empilées. L\'avatar, petit, dans le coin, pointe les chiffres.',
+  anim:'Compteurs qui défilent de 0 à la valeur, chaque pastille arrive avec un léger zoom. Confettis discrets sur le 30 %.',
+  son:'Tic-tic pendant les compteurs, impact sur « 30 % ».'},
+ {id:'p4',t:'Les marques',s:20,e:28,
+  v:'<div class="bar L" style="top:14%">DIMEXOI /// BOIS D\'ORIENT /// CŒUR D\'ACIER</div><div class="bar C" style="top:24%">CHR DISCOUNT OI /// ADDARIO CUISINES /// STAR LITERIE</div><div class="t" style="top:37%;font-size:17px">stratégie · contenus · reporting</div>'+A+'low">',
+  vo:'« DIMEXOI, Bois d\'Orient, Cœur d\'Acier, CHR Discount OI, Addario Cuisines, Star Literie : je gère leur stratégie, leurs contenus et leur reporting, en lien direct avec la direction. »',
+  ecran:'Deux bandeaux de noms de marques qui défilent en sens inverse. En dessous, trois mots-clés du poste, l\'avatar en bas.',
+  anim:'Bandeaux en défilement continu (déjà dans la vidéo actuelle). Chaque mot-clé s\'allume quand il est prononcé.',
+  son:'Whoosh à l\'entrée des bandeaux.'},
+ {id:'p5',t:'Sites et SaaS',s:28,e:36,
+  v:'<div class="t" style="top:7%;font-size:22px">5+ sites &amp; apps<br>+ 1 SaaS</div><div class="sc W" style="top:25%;left:8%;width:62%;height:16%;border:3px solid #1C1A22"></div><div class="k L" style="top:27%;left:12%">dimexoi.fr</div><div class="sc W" style="top:37%;left:28%;width:62%;height:16%;border:3px solid #1C1A22"></div><div class="k C" style="top:39%;left:32%">Cockpit groupe</div>'+A+'mini" style="left:4%;right:auto">',
+  vo:'« J\'ai conçu plus de 5 sites et apps, dont dimexoi.fr, et même un SaaS interne : le cockpit du groupe. »',
+  ecran:'Fenêtres de navigateur qui s\'empilent avec les vraies captures : dimexoi.fr, raumplus.re, le cockpit. L\'avatar tient son ordi, écran vers nous.',
+  anim:'Les fenêtres arrivent en cascade avec une légère inclinaison, la page défile à l\'intérieur de chaque fenêtre.',
+  son:'Clic de souris à chaque fenêtre.'},
+ {id:'p6',t:'Création et IA',s:36,e:43,
+  v:'<div class="t" style="top:7%;font-size:22px">photo · vidéo · IA</div><div class="sc L" style="top:22%;left:8%;width:40%;height:22%"></div><div class="sc C" style="top:22%;left:52%;width:40%;height:22%"></div><div class="sc W" style="top:47%;left:8%;width:84%;height:14%;border:3px solid #1C1A22"></div><div class="k D" style="top:51%;left:14%">Chaise JAYA</div>'+A+'mini">',
+  vo:'« Je crée les contenus photo, vidéo et les visuels produits, de plus en plus avec l\'IA générative. »',
+  ecran:'Mosaïque de tes vrais visuels : posts Meta et rendus IA de la chaise JAYA. L\'avatar, en petit, fait un clin d\'œil.',
+  anim:'Les cases de la mosaïque se retournent une à une. Une étiquette « IA » se colle en biais sur les visuels générés.',
+  son:'Déclencheur d\'appareil photo sur chaque case.'},
+ {id:'p7',t:'Mama Milk',s:43,e:49,
+  v:'<div class="t" style="top:7%;font-size:22px">Side project</div><div class="phone" style="top:20%;left:28%;width:44%;height:42%"></div><div class="k L" style="top:36%;left:31%">Mama Milk</div>'+A+'low" style="height:36%">',
+  vo:'« Et à côté, j\'ai développé Mama Milk, une appli mobile, avec Claude Code. »',
+  ecran:'Un iPhone au centre avec les écrans de Mama Milk. L\'avatar le tient et nous le montre.',
+  anim:'Le téléphone monte et pivote légèrement, les écrans de l\'appli glissent à l\'intérieur comme un vrai swipe.',
+  son:'Petit son de notification.'},
+ {id:'p8',t:'Mes 3 piliers',s:49,e:57,
+  v:'<div class="k L" style="top:10%;left:8%;font-size:16px">Stratégie &amp; marque</div><div class="k C" style="top:21%;left:20%;font-size:16px">Création &amp; digital</div><div class="k D" style="top:32%;left:14%;font-size:16px">No-code &amp; IA</div><div class="k W" style="top:46%;left:6%">Canva</div><div class="k W" style="top:46%;right:6%">Claude</div><div class="k W" style="top:54%;left:4%">Zapier</div><div class="k W" style="top:54%;right:4%">Shopify</div>'+A+'low">',
+  vo:'« Stratégie de marque, création digitale, no-code et IA : ce sont mes trois terrains de jeu. »',
+  ecran:'Trois blocs de couleur empilés, un par pilier. Autour de l\'avatar, les logos de tes outils gravitent.',
+  anim:'Chaque bloc claque à l\'écran sur le mot prononcé. Les outils tournent doucement en orbite autour de l\'avatar.',
+  son:'Trois impacts courts, un par pilier.'},
+ {id:'p9',t:'Formation',s:57,e:63,
+  v:'<div class="t" style="top:8%;font-size:22px">Formation</div><div class="k W" style="top:22%;left:8%">2017 · DUT GEA</div><div class="k W" style="top:31%;left:14%">2018 · Licence com</div><div class="k L" style="top:40%;left:20%;font-size:15px">2020 · Master webmarketing</div>'+A+'mini">',
+  vo:'« Côté formation : un master webmarketing et social media, obtenu en alternance en 2020. »',
+  ecran:'Escalier de trois marches : DUT, licence, master. L\'avatar, en petit, a la main au menton.',
+  anim:'Les marches montent une à une, la dernière (master) en lavande avec un petit chapeau de diplômé qui tombe dessus.',
+  son:'Notes montantes sur chaque marche.'},
+ {id:'p10',t:'On en parle ?',s:63,e:72,
+  v:'<div class="t" style="top:8%;font-size:28px">On en parle ?</div><div class="k L" style="top:25%;left:8%">Email</div><div class="k C" style="top:33%;left:8%">Téléphone</div><div class="k W" style="top:41%;left:8%">Lien vers le CV</div>'+A+'full" style="height:52%">',
+  vo:'« Vous cherchez quelqu\'un d\'autonome, qui fait le lien entre stratégie et terrain ? Parlons-en ! »',
+  ecran:'Avatar en grand, pouce levé. Au-dessus, « On en parle ? » puis tes coordonnées et le lien vers ton CV en ligne.',
+  anim:'Rebond final de l\'avatar, coordonnées qui apparaissent une à une, confettis aux couleurs du CV. Dernière image fixe 2 s.',
+  son:'Impact final, la musique s\'arrête net sur le pouce levé.'}
+];
+const T=72,f=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+document.getElementById('tl').innerHTML=plans.map(p=>`<a href="#${p.id}" style="width:${(p.e-p.s)/T*100}%" title="${p.t}">${p.e-p.s}s</a>`).join('');
+document.getElementById('plans').innerHTML=plans.map((p,i)=>`<article class="plan" id="${p.id}">
+ <div class="v" role="img" aria-label="Esquisse du plan ${i+1}">${p.v}</div>
+ <div><span class="tc">Plan ${i+1} · ${f(p.s)} → ${f(p.e)}</span><h3>${p.t}</h3>
+ <p class="vo">${p.vo}</p>
+ <dl><dt>À l'écran</dt><dd>${p.ecran}</dd><dt>Animation</dt><dd>${p.anim}</dd><dt>Son</dt><dd>${p.son}</dd></dl></div>
+</article>`).join('');
+}
+</script>
+</body>
+</html>
