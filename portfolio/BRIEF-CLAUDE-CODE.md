@@ -94,7 +94,7 @@ Contenus · site web · campagnes Meta · campagnes emailing · montage vidéo �
 1. 2020 · Master Webmarketing et Social Media, Créalise de La Réunion, en alternance
 2. 2018 · Licence Communication, Université de La Réunion
 3. 2017 · DUT Gestion des entreprises, IUT de La Réunion, en alternance
-4. Baccalauréat scientifique, option Sciences de l'ingénieur (SI) : `<!-- À COMPLÉTER : année -->`
+4. 2015 · Baccalauréat scientifique, option Sciences de l'ingénieur (SI)
 
 Ajouter une 4ᵉ pastille pour le bac. Ajouter « Permis B » en pastille sous les outils, ou dans le contact.
 
@@ -135,7 +135,7 @@ Claude · Claude Code · ChatGPT · Cowork · Zapier · Glide · Canva · Lightr
    - Bois d'Orient : bois & déco
    - CHR Discount OI : CHR & pro
    - poterie.re : poterie
-   - Basalt Invest : `<!-- À COMPLÉTER : secteur -->`, afficher seulement le nom
+   - Basalt Invest : mobilier et aménagement pour CHR et locations saisonnières (texte complet en infobulle `title` : « Mobilier et aménagement d'intérieur pour professionnels CHR et locations saisonnières »)
    - Bois Langka : bois
 7. **Création IA** : les 3 visuels JAYA, puis une ligne qui liste le périmètre IA (contenus, site web, Meta, emailing, montage vidéo, Kokpit).
 8. **Ce que j'apporte** (pleine largeur) : garder les 3 colonnes.
@@ -173,8 +173,6 @@ Claude · Claude Code · ChatGPT · Cowork · Zapier · Glide · Canva · Lightr
 ## Questions ouvertes pour Laurence
 
 - Le **±30 %** de contribution au CA : on le garde ? Si oui, avec quelle formulation exacte ?
-- L'**année du bac S SI**.
-- Le **secteur de Basalt Invest**, pour son dossier dans « Mes univers ».
 - Une **capture de dimexoi.fr**, à déposer dans `portfolio/img/dimexoi-site.jpg`.
 - Un **visuel de newsletter**, pour la partie emailing de l'étude de cas.
 - Les **projets perso** (Mama Milk, Copa, le jeu pour les neveux) : à récapituler à l'étape suivante.
