@@ -107,7 +107,7 @@ h1 .s{position:absolute;left:14%;bottom:-.5em;font-size:.72em;transform:rotate(-
 .lab{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
 .proj{display:flex;flex-direction:column;border:2px solid var(--navy);border-radius:10px;overflow:hidden;background:#fff}
 .proj .shot{aspect-ratio:4/5;background:var(--mist);overflow:hidden;border-bottom:2px solid var(--navy)}
-.proj .shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+.proj .shot img,.proj .shot video{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
 .proj div.t{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
 .proj h3{font-size:14px}
 .proj p{font-size:14px;color:var(--soft);margin:0;flex:1}
@@ -328,9 +328,10 @@ const lab=[
  {n:'Loto Quine Family',tag:'Jeu en ligne',d:'L\'après-midi loto quine de la famille, à distance, avec connexion par simple pseudo.',img:'lab-loto-m.jpg'},
  {n:'Mon Carnet de Lecture',tag:'App',d:'Carnet d\'avis de lecture, avec recherche et filtres « en cours » et « terminés ».',img:'lab-mybookreviews-m.jpg'},
  {n:'Copa',tag:'App familiale',d:'L\'organisation de la maison à deux : agenda partagé, liste de courses, planning des repas, budget et envies.',img:'lab-copa-m.jpg'},
- {n:'Invitation d\'anniversaire',tag:'Faire-part animé',d:'Une invitation qui s\'ouvre comme un bouquet de fleurs, avec date, lieu et itinéraire.',img:'lab-anniversaire-m.jpg'}
+ {n:'Invitation d\'anniversaire',tag:'Faire-part animé',d:'Une invitation qui s\'ouvre comme un bouquet de fleurs, avec date, lieu et itinéraire.',img:'lab-anniversaire-m.jpg',video:'lab-anniversaire.mp4'}
 ];
-document.getElementById('lab').innerHTML=lab.map(p=>`<article class="proj${p.big?' big':''}"><div class="shot"><img src="img/${p.img}" alt="Aperçu de ${p.n}"${p.pos?` style="object-position:${p.pos}"`:''}></div><div class="t"><span class="tag">${p.tag}</span><h3>${p.n}</h3><p>${p.d}</p>${p.url?`<a href="${p.url}">Voir le projet</a>`:'<span class="tag" style="color:var(--soft)">Usage privé</span>'}</div></article>`).join('');
+document.getElementById('lab').innerHTML=lab.map(p=>`<article class="proj${p.big?' big':''}"><div class="shot">${p.video?`<video src="img/${p.video}" poster="img/${p.img}" autoplay muted loop playsinline aria-label="Animation de ${p.n}"></video>`:`<img src="img/${p.img}" alt="Aperçu de ${p.n}"${p.pos?` style="object-position:${p.pos}"`:''}>`}</div><div class="t"><span class="tag">${p.tag}</span><h3>${p.n}</h3><p>${p.d}</p>${p.url?`<a href="${p.url}">Voir le projet</a>`:'<span class="tag" style="color:var(--soft)">Usage privé</span>'}</div></article>`).join('');
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('.proj video').forEach(v=>{v.removeAttribute('autoplay');v.pause()});
 }
 </script>
 </body>
