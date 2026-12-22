@@ -19,6 +19,8 @@ Mettre à jour la page `portfolio/index.html` : un portfolio-CV d'une seule page
 | `portfolio/img/meta-1..3.jpg` | Posts Meta DIMEXOI / Bois d'Orient |
 | `portfolio/img/jaya-1..3.jpg` | Visuels produits générés par IA (chaise JAYA) |
 | `portfolio/img/mm-*.jpg` | Écrans de l'app Mama Milk |
+| `portfolio/img/dimexoi-site.jpg`, `dimexoi-cuisine.jpg` | Captures de dimexoi.fr (accueil et page Cuisine), 1200×750 |
+| `portfolio/img/simulateur-cuisine.jpg`, `simulateur-formulaire.jpg` | Captures du simulateur 3D cuisine.dimexoi.fr, 1200×750 |
 | `index.html` (racine) | Ancien CV : **ne pas modifier** |
 
 ## Direction artistique : Éditorial marine
@@ -119,19 +121,23 @@ Claude · Claude Code · ChatGPT · Cowork · Zapier · Glide · Canva · Lightr
 4. **Mon travail au quotidien** : 6 tuiles.
    - Stratégie de marque : tuile pleine « DIMEXOI × Bois d'Orient », sous-titre « 95 % de mon travail aujourd'hui »
    - Contenus & social media Meta : `meta-3.jpg`
-   - Site web dimexoi.fr : tuile pleine bordeaux « dimexoi.fr », sous-titre « SEO & GEO »
+   - Site web dimexoi.fr : image `dimexoi-site.jpg`
    - Campagnes emailing : tuile pleine marine « Emailing », sous-titre « Brevo »
    - Montage vidéo & création IA : `jaya-2.jpg`
    - Kokpit et simulateur 3D : tuile pleine marine « Kokpit + 3D », sous-titre « SaaS interne et simulateur de cuisines »
 5. **Étude de cas · DIMEXOI × Bois d'Orient** (colonne haute)
    - **01 Site web dimexoi.fr** : site vitrine et e-commerce, construit avec Claude Code, optimisé SEO et GEO.
-     - Garder le cadre navigateur. Laisser `meta-1.jpg` avec la mention « Visuel provisoire » tant qu'aucune capture `img/dimexoi-site.jpg` n'existe. Si le fichier existe, l'utiliser et retirer la mention.
+     - Cadre navigateur (barre d'adresse « dimexoi.fr ») avec la capture `img/dimexoi-site.jpg` (page d'accueil). Retirer la mention « Visuel provisoire ».
+     - En dessous, une petite capture `img/dimexoi-cuisine.jpg` (page Cuisine), qui fait le lien avec le simulateur.
    - **02 Campagnes Meta** : grille `meta-1..3` + `jaya-1..3`, avec le texte actuel.
    - **03 Campagnes emailing** : bloc texte seul. `<!-- À COMPLÉTER : visuel d'une newsletter, résultat chiffré si Laurence en donne un -->`
    - **04 Kokpit** : « SaaS métier interne de pilotage et de gestion du groupe, construit avec Claude Code et Cowork. »
-   - **05 Simulateur 3D de cuisines** : « Un simulateur 3D qui permet de composer sa cuisine en ligne et qui collecte des prospects qualifiés. Conçu en vibe coding. »
-     - Bloc texte marine, puis un cadre navigateur avec `img/simulateur-cuisine.jpg` si le fichier existe. Sinon, pas d'image.
-     - `<!-- À COMPLÉTER : marque ou site qui l'héberge, lien, nombre de prospects collectés si Laurence le donne -->`
+   - **05 Simulateur 3D de cuisines · cuisine.dimexoi.fr** : bloc texte marine.
+     - Texte : « Un simulateur 3D gratuit, conçu en vibe coding. Le client compose sa cuisine en teck (meubles bas, colonnes, îlot), choisit finition, façades, poignées et plan de travail, et repart avec un devis estimatif. Chaque demande de devis devient un prospect qualifié pour le showroom. »
+     - Trois puces courtes, reprises du site : Composez · Habillez · Chiffrez.
+     - Un cadre navigateur (barre d'adresse « cuisine.dimexoi.fr ») avec `img/simulateur-cuisine.jpg` (vue 3D). En dessous, `img/simulateur-formulaire.jpg` en plus petit, légendé « Proposez-moi une cuisine : le formulaire qui qualifie le projet ».
+     - Un bouton « Essayer le simulateur » qui pointe vers https://cuisine.dimexoi.fr/
+     - `<!-- À COMPLÉTER : nombre de prospects ou de devis générés, si Laurence le donne -->`
    - **Retirer Mama Milk** de l'étude de cas : il ira dans la section des projets perso (étape suivante).
 6. **Mes univers** : une icône dossier par marque accompagnée. Mettre DIMEXOI et Bois d'Orient en tête, avec un dossier plus foncé.
    - DIMEXOI : mobilier
@@ -175,7 +181,6 @@ Claude · Claude Code · ChatGPT · Cowork · Zapier · Glide · Canva · Lightr
 
 ## Questions ouvertes pour Laurence
 
-- Une **capture de dimexoi.fr**, à déposer dans `portfolio/img/dimexoi-site.jpg`.
 - Un **visuel de newsletter**, pour la partie emailing de l'étude de cas.
-- Le **simulateur 3D de cuisines** : pour quelle marque, en ligne à quelle adresse, et une capture (`portfolio/img/simulateur-cuisine.jpg`).
+- Le **simulateur 3D** : un chiffre de résultat (nombre de devis ou de prospects), si tu en as un.
 - Les **projets perso** (Mama Milk, Copa, le jeu pour les neveux) : à récapituler à l'étape suivante.
