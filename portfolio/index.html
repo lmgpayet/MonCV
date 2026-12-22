@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Laurence Payet</title>
+<meta name="claude:search" content="Portfolio-CV d'une responsable marketing et communication, présenté comme une planche de type media kit : grand titre avec signature manuscrite, chiffres clés, diplômes, missions, étude de cas, visuels créés avec l'IA et contact. Deux directions artistiques au choix : bleu poudré façon portfolio de créatrice de contenu, ou éditorial bleu marine façon social media manager.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;700;800&family=Mrs+Saint+Delafield&family=DM+Sans:opsz,wght@9..40,400;9..40,600&display=swap" rel="stylesheet">
+<style>
+/* ---------- Direction artistique 1 : bleu poudré ---------- */
+body[data-da=poudre]{
+ --page:#fdf6f8;--card:#fdf6f8;--panel:#bcd9f3;--panel2:#e3effa;--navy:#173a63;--ink:#22324a;--soft:#4f607a;
+ --accent:#173a63;--script:#ffffff;--glow:0 0 6px #6fa8dc,0 0 18px #6fa8dc;--line:#173a63;
+ --hfont:"Montserrat",sans-serif;--hw:800;--case:none;--track:-.02em;--gap:0px;--radius:0px;--pad:clamp(22px,4vw,48px)}
+/* ---------- Direction artistique 2 : éditorial marine ---------- */
+body[data-da=edito]{
+ --page:linear-gradient(180deg,#46557a,#aab3c7 50%,#46557a);--card:#ffffff;--panel:#1f2c4d;--panel2:#eef0f5;--navy:#1f2c4d;--ink:#1f2c4d;--soft:#4a5368;
+ --accent:#8c1c22;--script:#8c1c22;--glow:none;--line:#1f2c4d;
+ --hfont:"Anton",sans-serif;--hw:400;--case:uppercase;--track:-.01em;--gap:clamp(14px,2vw,26px);--radius:6px;--pad:clamp(22px,3.4vw,44px)}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;color-scheme:light}
+body{margin:0;background:var(--page);background-attachment:fixed;color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--hfont);font-weight:var(--hw);text-transform:var(--case);letter-spacing:var(--track);color:var(--navy);margin:0;line-height:1}
+h2{font-size:clamp(34px,5vw,56px);position:relative}
+h3{font-size:clamp(18px,2vw,22px)}
+.s{font-family:"Mrs Saint Delafield",cursive;font-weight:400;text-transform:none;color:var(--script);text-shadow:var(--glow);letter-spacing:0}
+body[data-da=poudre] h2 .s{color:var(--navy);text-shadow:none;font-size:.8em}
+h2 .s{font-size:.9em;margin-left:.1em}
+p{margin:0 0 12px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--panel);display:flex;flex-wrap:wrap;justify-content:center;gap:4px clamp(14px,4vw,56px);padding:12px 16px}
+nav a{font:800 14px "Montserrat",sans-serif;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;color:var(--navy);padding:6px 0}
+body[data-da=poudre] nav a::before{content:"♥ ";color:#fff}
+body[data-da=edito] nav{background:#fff;margin:var(--gap) auto 0;max-width:1240px;width:calc(100% - 32px);border-radius:var(--radius)}
+nav a:first-child{font-size:15px}
+
+/* plan de travail */
+.board{max-width:1240px;margin:0 auto;padding:var(--gap) 0 calc(var(--gap) + 80px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap);grid-auto-flow:dense}
+body[data-da=edito] .board{padding-inline:16px}
+.card{background:var(--card);padding:var(--pad);border-radius:var(--radius);position:relative;overflow:hidden}
+.wide{grid-column:1/-1}
+.tall{grid-row:span 3}
+body[data-da=edito] .card::after{content:"•••";position:absolute;top:10px;right:18px;font-size:22px;letter-spacing:2px;color:var(--navy);line-height:1}
+body[data-da=edito] .hero::after{display:none}
+body[data-da=poudre] .card.alt{background:var(--panel2)}
+body[data-da=poudre] .wave{border-top:14px solid var(--panel);}
+@media(max-width:900px){.board{grid-template-columns:1fr}.tall{grid-row:auto}}
+
+/* décor */
+.ast{position:absolute;width:44px;height:44px;color:var(--accent);pointer-events:none}
+body[data-da=edito] .ast{width:30px;height:30px}
+.ast use{fill:currentColor}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center;min-height:min(620px,90vh)}
+.frame{position:relative;max-width:420px;justify-self:center;width:100%}
+.frame img{width:100%;aspect-ratio:3/4;object-fit:cover;border:4px solid var(--navy);border-radius:26px}
+body[data-da=edito] .frame img{border:0;border-radius:50% 50% 0 0/36% 36% 0 0}
+.hi{font:500 clamp(18px,2vw,24px) "Montserrat",sans-serif;color:var(--navy);margin-bottom:8px}
+.name{font-size:clamp(58px,10vw,132px);position:relative;display:inline-block}
+.name .s{position:absolute;left:12%;bottom:-.55em;font-size:.75em;transform:rotate(-8deg);white-space:nowrap}
+.role{font:800 clamp(14px,1.6vw,18px) "Montserrat",sans-serif;text-transform:uppercase;color:var(--navy);margin:clamp(40px,6vw,70px) 0 18px;display:flex;align-items:center;gap:12px}
+.role::before{content:"";height:2px;width:70px;background:var(--navy)}
+.lead{max-width:52ch;font-size:17px}
+.sites{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.sites a{font-weight:600;text-decoration:none;border:2px solid var(--navy);border-radius:999px;padding:6px 16px;color:var(--navy)}
+body[data-da=edito] .hero{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}
+body[data-da=edito] .name{font-size:clamp(64px,11vw,150px)}
+@media(max-width:760px){.hero{grid-template-columns:1fr!important;min-height:0}.frame{max-width:300px;order:-1}}
+
+/* qui suis-je */
+.who{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:start}
+.who img{border-radius:18px;border:3px solid var(--navy);aspect-ratio:4/5;object-fit:cover;object-position:top}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0;border:2px solid var(--navy);border-radius:14px;padding:10px 14px;width:max-content;max-width:100%}
+body[data-da=poudre] .stats{background:var(--panel2);border-color:var(--panel)}
+.stats div{padding-right:14px;margin-right:4px}
+.stats b{font:800 24px "Montserrat",sans-serif;color:var(--navy);display:block;line-height:1.1}
+.stats span{font-size:13px;color:var(--soft)}
+.brands{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:18px;font:800 15px "Montserrat",sans-serif;color:var(--navy);letter-spacing:.02em}
+body[data-da=poudre] .brands{background:#fff;margin-inline:calc(var(--pad)*-1);margin-bottom:calc(var(--pad)*-1);padding:14px var(--pad)}
+@media(max-width:560px){.who{grid-template-columns:1fr}.who img{max-width:220px}}
+
+/* diplômes */
+.quals{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:20px;align-items:center}
+.pills{display:grid;gap:10px}
+.pill{border:2px solid var(--navy);border-radius:14px;padding:10px 14px;text-align:center;background:#fff;font-size:15px}
+.pill b{display:block;font-family:"Montserrat",sans-serif;color:var(--navy)}
+.diploma{background:#fffdf7;border:6px double #b9a77a;padding:16px;text-align:center;font-family:Georgia,serif;color:#333;position:relative}
+.diploma small{display:block;font-size:13px;letter-spacing:.05em}
+.diploma strong{display:block;font-size:20px;margin:10px 0}
+.diploma .seal{position:absolute;right:10px;top:-6px;width:22px;height:40px;background:var(--accent);clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tools span{background:var(--panel2);border-radius:10px;padding:6px 12px;font-weight:600;font-size:14px;color:var(--navy)}
+body[data-da=poudre] .tools span{background:#fff}
+@media(max-width:560px){.quals{grid-template-columns:1fr}}
+
+/* missions */
+.works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.work .pic{aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:var(--panel);display:grid;place-items:center;padding:10px;text-align:center}
+.work .pic img{width:100%;height:100%;object-fit:cover}
+.work h3{font:800 13px "Montserrat",sans-serif;text-transform:uppercase;margin:10px 0 4px}
+.work p{font-size:14px;color:var(--soft)}
+.tile{font:800 clamp(18px,2vw,24px)/1.05 var(--hfont);text-transform:uppercase;color:#fff}
+.tile small{display:block;font:600 13px "DM Sans";text-transform:none;margin-top:6px;opacity:.85}
+body[data-da=poudre] .tile{color:var(--navy)}
+.pic.lav{background:var(--accent)}.pic.ink{background:var(--navy)}
+body[data-da=poudre] .pic.lav{background:#f7c9d8}body[data-da=poudre] .pic.ink{background:var(--panel)}
+@media(max-width:640px){.works{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* étude de cas */
+.case h2{display:inline}
+.case .intro{margin:16px 0 22px}
+.blk{margin-top:22px}
+.blk h3{font:800 14px "Montserrat",sans-serif;text-transform:uppercase;margin-bottom:8px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:12px}
+.note{background:var(--navy);color:#fff;padding:14px;font-size:15px;border-radius:4px}
+.note p:last-child{margin:0}
+.browser{border:2px solid var(--navy);border-radius:8px;overflow:hidden;background:#fff}
+.browser .top{display:flex;gap:5px;padding:7px 10px;background:var(--panel2);align-items:center;font-size:12px;color:var(--soft)}
+.browser .top i{width:8px;height:8px;border-radius:50%;background:#c9cfdb}
+.browser img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.feed{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.feed img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.phones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.phone{border:4px solid #1b1b1f;border-radius:18px;overflow:hidden;background:#1b1b1f}
+.phone img{border-radius:12px;aspect-ratio:254/550;object-fit:cover;width:100%}
+@media(max-width:560px){.split{grid-template-columns:1fr}.phones{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* univers (dossiers) */
+.niche{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 12px;margin-top:22px;text-align:center}
+.folder svg{width:64px;height:52px;margin:0 auto 4px;display:block}
+.folder span{font-size:14px;font-weight:600}
+.folder small{display:block;font-size:13px;color:var(--soft)}
+
+/* photos IA */
+.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.photos figure{margin:0}
+.photos img{aspect-ratio:3/4;object-fit:cover;width:100%;border-radius:10px;border:3px solid var(--navy)}
+body[data-da=edito] .photos img{border:0;border-radius:2px}
+.photos figcaption{font-size:13px;margin-top:6px;color:var(--soft)}
+.photos figcaption b{display:block;font:800 13px "Montserrat";text-transform:uppercase;color:var(--navy)}
+
+/* services */
+.offer{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:22px;border:2px solid var(--panel);border-radius:10px;background:#fff}
+.offer>div{padding:20px;border-right:2px dashed var(--panel)}
+.offer>div:last-child{border:0}
+.offer h3{font:800 16px "Montserrat";text-transform:uppercase;text-align:center;margin-bottom:10px}
+.offer ul{list-style:none;padding:0;margin:12px 0 0;font-size:15px}
+.offer li{padding:5px 0 5px 26px;position:relative}
+.offer li::before{content:"✓";position:absolute;left:0;top:5px;width:18px;height:18px;border-radius:4px;background:var(--navy);color:#fff;font-size:12px;display:grid;place-items:center}
+.offer .foot{font:800 13px "Montserrat";text-transform:uppercase;text-align:center;margin-top:14px;color:var(--soft)}
+@media(max-width:760px){.offer{grid-template-columns:1fr}.offer>div{border-right:0;border-bottom:2px dashed var(--panel)}}
+
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(20px,4vw,48px);align-items:center}
+.contact img{border-radius:22px;border:4px solid var(--navy);aspect-ratio:1;object-fit:cover;object-position:top;max-width:320px}
+.lines{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:22px}
+.lines div{border:2px solid var(--navy);border-radius:12px;padding:12px 16px;background:#fff}
+.lines small{display:block;font:800 12px "Montserrat";text-transform:uppercase;color:var(--soft)}
+.lines a,.lines span{font-weight:600;font-size:17px;overflow-wrap:anywhere;text-decoration:none}
+@media(max-width:640px){.contact{grid-template-columns:1fr}.contact img{max-width:200px}}
+
+/* sélecteur de DA */
+.switch{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);z-index:9;display:flex;background:#fff;border-radius:999px;padding:5px;box-shadow:0 6px 24px #0003;gap:4px}
+.switch button{border:0;border-radius:999px;padding:10px 18px;min-height:44px;font:700 14px "Montserrat",sans-serif;cursor:pointer;background:transparent;color:#1f2c4d}
+.switch button[aria-pressed=true]{background:#1f2c4d;color:#fff}
+.switch button:focus-visible,nav a:focus-visible{outline:3px solid #6fa8dc;outline-offset:2px}
+@media(prefers-reduced-motion:no-preference){.card{transition:background .3s}}
+</style>
+</head>
+<body data-da="edito">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="burst" viewBox="0 0 100 100"><path d="M50 0l7 30 25-18-13 28 31 2-29 11 22 22-30-9 2 31-15-27-15 27 2-31-30 9 22-22L0 42l31-2-13-28 25 18z"/></symbol>
+ <symbol id="fold" viewBox="0 0 64 52"><path d="M2 8a4 4 0 014-4h18l6 6h28a4 4 0 014 4v32a4 4 0 01-4 4H6a4 4 0 01-4-4z" fill="#5aa1e3"/><path d="M2 16h60v30a4 4 0 01-4 4H6a4 4 0 01-4-4z" fill="#8cc2f2"/></symbol>
+</svg>
+
+<nav aria-label="Sections">
+ <a href="#accueil">Laurence Payet</a><a href="#parcours">Parcours</a><a href="#travail">Mon travail</a><a href="#cas">Étude de cas</a><a href="#contact">Contact</a>
+</nav>
+
+<main class="board">
+
+ <section class="card hero wide" id="accueil">
+  <svg class="ast" style="top:28px;left:24px"><use href="#burst"/></svg>
+  <div class="frame"><img src="img/avatar.jpg" alt="Avatar 3D de Laurence Payet, ordinateur rose en main"></div>
+  <div>
+   <p class="hi">Bonjour, moi c'est</p>
+   <h1 class="name">Laurence <span class="s">Payet</span></h1>
+   <p class="role">Responsable marketing groupe</p>
+   <p class="lead">7 ans à piloter seule la communication de six marques du groupe ALDAM, à La Réunion. Stratégie, contenus, sites web et outils IA : je fais le lien entre la direction et le terrain.</p>
+   <div class="sites"><a href="https://dimexoi.fr">dimexoi.fr</a><a href="https://raumplus.re">raumplus.re</a></div>
+  </div>
+ </section>
+
+ <section class="card" id="parcours">
+  <h2>Qui suis-je <span class="s">?</span></h2>
+  <div class="who" style="margin-top:18px">
+   <div>
+    <p>Responsable marketing chez DIMEXOI, au sein du groupe ALDAM, depuis 2018. Je construis et pilote la stratégie de communication de toutes les enseignes, en collaboration directe avec la direction.</p>
+    <p>Sans équipe dédiée, je décide, priorise et exécute : photo, vidéo, print, digital, sites web, reporting… avec une appétence forte pour le no-code et l'IA.</p>
+   </div>
+   <img src="img/avatar.jpg" alt="">
+  </div>
+  <div class="stats">
+   <div><b>7 ans</b><span>d'expérience</span></div>
+   <div><b>5+</b><span>marques pilotées</span></div>
+   <div><b>5+</b><span>sites &amp; apps</span></div>
+   <div><b>±30 %</b><span>contribution au CA</span></div>
+  </div>
+  <div class="brands"><span>DIMEXOI</span><span>Bois d'Orient</span><span>Cœur d'Acier</span><span>CHR Discount OI</span><span>Addario Cuisines</span><span>Star Literie</span></div>
+ </section>
+
+ <section class="card alt">
+  <svg class="ast" style="top:24px;left:22px"><use href="#burst"/></svg>
+  <h2 style="text-align:right">Diplômes <span class="s">&amp; outils</span></h2>
+  <div class="quals">
+   <div class="pills">
+    <div class="pill"><b>2020 · Master</b>Webmarketing et social media<br>Créalise, en alternance</div>
+    <div class="pill"><b>2018 · Licence</b>Communication<br>Université de La Réunion</div>
+    <div class="pill"><b>2017 · DUT</b>Gestion des entreprises<br>IUT de La Réunion, en alternance</div>
+   </div>
+   <div class="diploma"><span class="seal"></span><small>Créalise de La Réunion</small><strong>Master Webmarketing &amp; Social Media</strong><small>2020</small></div>
+  </div>
+  <div class="tools"><span>Claude</span><span>Claude Code</span><span>ChatGPT</span><span>Cowork</span><span>Zapier</span><span>Glide</span><span>Canva</span><span>Lightroom</span><span>CapCut</span><span>Meta Business</span><span>Google Ads</span><span>WooCommerce</span><span>Shopify</span><span>Brevo</span><span>Sellsy</span><span>Trello</span></div>
+ </section>
+
+ <section class="card" id="travail">
+  <svg class="ast" style="top:30px;left:20px;width:26px;height:26px"><use href="#burst"/></svg>
+  <h2 style="padding-left:34px">Mon travail <span class="s">au quotidien</span></h2>
+  <div class="works" id="works"></div>
+ </section>
+
+ <section class="card tall alt" id="cas">
+  <h2>Étude de cas</h2>
+  <p class="intro">Six enseignes, une seule personne aux commandes : comment j'ai structuré la présence digitale du groupe, du site e-commerce jusqu'au SaaS de pilotage interne.</p>
+
+  <div class="blk">
+   <h3>Site web 01 · dimexoi.fr</h3>
+   <div class="split">
+    <div class="note"><p>Site vitrine et e-commerce, conçu entièrement en no-code avec Claude Code.</p><p>Optimisé pour le référencement classique (SEO) et pour les moteurs IA (GEO).</p></div>
+    <div class="browser"><div class="top"><i></i><i></i><i></i>&nbsp;dimexoi.fr</div><img src="img/meta-1.jpg" alt="Univers DIMEXOI : buffet en bois et rotin dans un salon lumineux"></div><small style="grid-column:2;font-size:13px;color:var(--soft)">Visuel provisoire, à remplacer par une capture du site.</small>
+   </div>
+  </div>
+
+  <div class="blk">
+   <h3 style="text-align:right">Feed Instagram 02 · DIMEXOI × Bois d'Orient</h3>
+   <div class="split">
+    <div class="feed"><img src="img/meta-1.jpg" alt="Post « Certains meubles restent »"><img src="img/meta-2.jpg" alt="Post campagne de janvier"><img src="img/meta-3.jpg" alt="Post « Ceci n'est pas une IA »"><img src="img/jaya-1.jpg" alt="Chaise JAYA"><img src="img/jaya-3.jpg" alt="Chaise JAYA, mise en scène"><img src="img/jaya-2.jpg" alt="Chaise JAYA, détail"></div>
+    <div class="note"><p>Storytelling produit, campagne de janvier créée avec l'IA et photos réelles mises en scène chez les clients.</p><p>Un même fil éditorial pour deux enseignes : des meubles qui durent, montrés par de vraies personnes.</p></div>
+   </div>
+  </div>
+
+  <div class="blk">
+   <h3>App 03 · Mama Milk</h3>
+   <div class="note" style="margin-bottom:10px"><p>Side project : une appli mobile de suivi du lait maternel, conçue et développée de A à Z avec Claude Code.</p></div>
+   <div class="phones"><div class="phone"><img src="img/mm-login.jpg" alt="Mama Milk, écran de connexion"></div><div class="phone"><img src="img/mm-dash.jpg" alt="Mama Milk, tableau de bord"></div><div class="phone"><img src="img/mm-stats.jpg" alt="Mama Milk, statistiques"></div><div class="phone"><img src="img/mm-diversif.jpg" alt="Mama Milk, diversification"></div></div>
+  </div>
+
+  <div class="blk">
+   <h3>SaaS 04 · Cockpit groupe</h3>
+   <div class="note"><p>Outil métier interne de pilotage et de gestion du groupe, construit avec Claude Code et Cowork, en plus de 4 à 5 sites et apps internes.</p></div>
+  </div>
+ </section>
+
+ <section class="card">
+  <h2>Mes <span class="s">univers</span></h2>
+  <div class="niche" id="niche"></div>
+ </section>
+
+ <section class="card">
+  <h2>Création <span class="s">IA</span></h2>
+  <p style="margin-top:12px">Visuels produits générés par IA pour la chaise JAYA : vue produit, détail matière, scène lifestyle.</p>
+  <div class="photos">
+   <figure><img src="img/jaya-1.jpg" alt="Chaise JAYA dans une pièce voûtée"><figcaption><b>Vue produit</b>Ambiance intérieure</figcaption></figure>
+   <figure><img src="img/jaya-2.jpg" alt="Main posée sur le dossier de la chaise JAYA"><figcaption><b>Détail matière</b>Lumière naturelle</figcaption></figure>
+   <figure><img src="img/jaya-3.jpg" alt="Femme posant la main sur la chaise JAYA"><figcaption><b>Lifestyle</b>Scène générée par IA</figcaption></figure>
+  </div>
+ </section>
+
+ <section class="card wide wave">
+  <h2 style="text-align:center">Ce que <span class="s">j'apporte</span></h2>
+  <div class="offer" id="offer"></div>
+ </section>
+
+ <section class="card wide contact alt" id="contact">
+  <img src="img/avatar.jpg" alt="">
+  <div>
+   <h2>Me contacter</h2>
+   <p style="margin-top:12px">Disponible pour échanger sur un poste en marketing et communication.</p>
+   <div class="lines">
+    <div><small>Email</small><a href="mailto:p.laurence140297@gmail.com">p.laurence140297@gmail.com</a></div>
+    <div><small>Téléphone</small><a href="tel:+262692430106">0692 43 01 06</a></div>
+    <div><small>Localisation</small><span>Piton Saint-Leu, La Réunion</span></div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<div class="switch" role="group" aria-label="Direction artistique">
+ <button id="da-edito" aria-pressed="true">Éditorial marine</button>
+ <button id="da-poudre" aria-pressed="false">Bleu poudré</button>
+</div>
+
+<script>
+{
+const works=[
+ {t:'Stratégie multimarques',d:'Positionnement et plan de communication de six enseignes, avec la direction.',tile:'6 marques<small>une stratégie groupe</small>',c:'ink'},
+ {t:'Social media Meta',d:'Posts, campagnes et storytelling produit sur Facebook et Instagram.',img:'meta-3.jpg'},
+ {t:'Sites web & e-commerce',d:'5+ sites et apps, WordPress, WooCommerce, Shopify, full no-code.',tile:'5+ sites<small>et 1 SaaS interne</small>',c:'lav'},
+ {t:'Création photo & vidéo',d:'Shootings, montage, visuels print et digitaux, newsletters.',img:'meta-2.jpg'},
+ {t:'No-code & IA',d:'Claude, ChatGPT, Zapier, Glide : automatisations et contenus optimisés.',img:'jaya-2.jpg'},
+ {t:'Analyse & reporting',d:'Reporting mensuel, KPIs d\'engagement et de trafic, amélioration continue.',tile:'±30 %<small>contribution mesurée au CA</small>',c:'ink'}
+];
+document.getElementById('works').innerHTML=works.map(w=>`<div class="work"><div class="pic ${w.c||''}">${w.img?`<img src="img/${w.img}" alt="">`:`<div class="tile">${w.tile}</div>`}</div><h3>${w.t}</h3><p>${w.d}</p></div>`).join('');
+
+const niche=[['Mobilier','DIMEXOI'],['Bois & déco','Bois d\'Orient'],['Acier','Cœur d\'Acier'],['CHR & pro','CHR Discount OI'],['Cuisines','Addario Cuisines'],['Literie','Star Literie']];
+document.getElementById('niche').innerHTML=niche.map(([a,b])=>`<div class="folder"><svg><use href="#fold"/></svg><span>${a}</span><small>${b}</small></div>`).join('');
+
+const offer=[
+ {t:'Pilotage stratégique',d:'Une communication groupe cohérente, alignée sur les objectifs commerciaux.',l:['Stratégie multimarques','Interface direction et équipes','Coordination multi-enseignes','Reporting mensuel et KPIs'],f:'Vision et autonomie'},
+ {t:'Création de contenus',d:'Des contenus qui racontent les produits et donnent envie.',l:['Photo, vidéo et montage','Posts et campagnes Meta','Print, newsletters, PLV','Visuels produits par IA'],f:'Du brief à la diffusion'},
+ {t:'Outils no-code & IA',d:'Des outils qui font gagner du temps à toute l\'équipe.',l:['Sites web et e-commerce','SaaS et apps internes','Automatisations Zapier','Workflows IA (Claude, ChatGPT)'],f:'Construits avec Claude Code'}
+];
+document.getElementById('offer').innerHTML=offer.map(o=>`<div><h3>${o.t}</h3><p style="font-size:15px;text-align:center">${o.d}</p><ul>${o.l.map(x=>`<li>${x}</li>`).join('')}</ul><p class="foot">${o.f}</p></div>`).join('');
+
+const btns={edito:document.getElementById('da-edito'),poudre:document.getElementById('da-poudre')};
+const set=da=>{document.body.dataset.da=da;for(const k in btns)btns[k].setAttribute('aria-pressed',k===da);try{localStorage.setItem('da',da)}catch(e){}};
+for(const k in btns)btns[k].addEventListener('click',()=>set(k));
+let saved=null;try{saved=localStorage.getItem('da')}catch(e){}
+const fromHash=location.hash==='#poudre'?'poudre':location.hash==='#edito'?'edito':null;
+set(fromHash||saved||'edito');
+}
+</script>
+</body>
+</html>
