@@ -81,7 +81,7 @@ Cœur d'Acier · Addario Cuisines · Star Literie · Raumplus Réunion
 - **8 ans** d'expérience
 - **10 marques** du groupe accompagnées (6 suivies, 4 en missions ponctuelles)
 - **95 %** de mon temps aujourd'hui sur DIMEXOI et Bois d'Orient
-- **±30 %** de contribution mesurée au CA : reprise de l'ancien CV, à garder seulement si Laurence la confirme (voir les questions ouvertes)
+- **±30 %** de contribution au chiffre d'affaires via les actions marketing (chiffre confirmé par Laurence). Libellé sous le chiffre : « contribution au CA »
 
 Retirer « 5+ sites & apps » : seul dimexoi.fr est mis en avant désormais.
 
@@ -172,7 +172,6 @@ Claude · Claude Code · ChatGPT · Cowork · Zapier · Glide · Canva · Lightr
 
 ## Questions ouvertes pour Laurence
 
-- Le **±30 %** de contribution au CA : on le garde ? Si oui, avec quelle formulation exacte ?
 - Une **capture de dimexoi.fr**, à déposer dans `portfolio/img/dimexoi-site.jpg`.
 - Un **visuel de newsletter**, pour la partie emailing de l'étude de cas.
 - Les **projets perso** (Mama Milk, Copa, le jeu pour les neveux) : à récapituler à l'étape suivante.
