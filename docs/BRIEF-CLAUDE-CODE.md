@@ -2,11 +2,11 @@
 
 > À donner tel quel à Claude Code, ouvert à la racine du dépôt `MonCV`.
 >
-> **Mise à jour :** `portfolio/index.html` a été refait selon ce brief, avec en plus une section « Le labo » (8 projets Vercel), un bloc « Pourquoi moi » et des appels à l'action de recrutement. Ce brief sert désormais de référence pour les prochaines retouches.
+> **Mise à jour :** `index.html` a été refait selon ce brief, avec en plus une section « Le labo » (8 projets Vercel), un bloc « Pourquoi moi » et des appels à l'action de recrutement. Ce brief sert désormais de référence pour les prochaines retouches.
 
 ## Objectif
 
-Mettre à jour la page `portfolio/index.html` : un portfolio-CV d'une seule page, en HTML/CSS/JS vanilla, sans build.
+Mettre à jour la page `index.html` : un portfolio-CV d'une seule page, en HTML/CSS/JS vanilla, sans build.
 
 1. Garder **uniquement** la direction artistique « Éditorial marine ». Supprimer le sélecteur de DA (`.switch`), tout le thème `body[data-da=poudre]` et la lecture de `localStorage`.
 2. Remplacer le contenu par les informations à jour ci-dessous. Elles priment sur l'ancien CV (`index.html` à la racine).
@@ -16,13 +16,13 @@ Mettre à jour la page `portfolio/index.html` : un portfolio-CV d'une seule page
 
 | Fichier | Rôle |
 |---|---|
-| `portfolio/index.html` | La page à modifier (HTML + CSS + JS dans le même fichier) |
-| `portfolio/img/avatar.jpg` | Avatar 3D (768×1024), utilisé dans l'accueil, « Qui suis-je » et le contact |
-| `portfolio/img/meta-1..3.jpg` | Posts Meta DIMEXOI / Bois d'Orient |
-| `portfolio/img/jaya-1..3.jpg` | Visuels produits générés par IA (chaise JAYA) |
-| `portfolio/img/mm-*.jpg` | Écrans de l'app Mama Milk |
-| `portfolio/img/dimexoi-site.jpg`, `dimexoi-cuisine.jpg` | Captures de dimexoi.fr (accueil et page Cuisine), 1200×750 |
-| `portfolio/img/simulateur-cuisine.jpg`, `simulateur-formulaire.jpg` | Captures du simulateur 3D cuisine.dimexoi.fr, 1200×750 |
+| `index.html` | La page à modifier (HTML + CSS + JS dans le même fichier) |
+| `img/avatar.jpg` | Avatar 3D (768×1024), utilisé dans l'accueil, « Qui suis-je » et le contact |
+| `img/meta-1..3.jpg` | Posts Meta DIMEXOI / Bois d'Orient |
+| `img/jaya-1..3.jpg` | Visuels produits générés par IA (chaise JAYA) |
+| `img/mm-*.jpg` | Écrans de l'app Mama Milk |
+| `img/dimexoi-site.jpg`, `dimexoi-cuisine.jpg` | Captures de dimexoi.fr (accueil et page Cuisine), 1200×750 |
+| `img/simulateur-cuisine.jpg`, `simulateur-formulaire.jpg` | Captures du simulateur 3D cuisine.dimexoi.fr, 1200×750 |
 | `index.html` (racine) | Ancien CV : **ne pas modifier** |
 
 ## Direction artistique : Éditorial marine
