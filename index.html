@@ -141,8 +141,8 @@ h1 .s{position:absolute;left:14%;bottom:-.5em;font-size:.72em;transform:rotate(-
 .tools .k{background:var(--navy);color:#fff}
 
 /* photos IA */
-.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
-.photos img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:2px}
+.photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.photos img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
 .photos figure{margin:0}
 .photos figcaption{font-size:13px;color:var(--soft);margin-top:5px}
 
@@ -246,11 +246,12 @@ footer{text-align:center;color:#fff;font-size:14px;padding:0 16px 30px}
 
  <section class="card">
   <h2>Création <span class="s">IA</span></h2>
-  <p style="margin-top:12px;color:var(--soft)">Contenus, visuels produits, campagnes Meta et emailing, montage vidéo : l'IA est dans mon process de création. Ici, la chaise JAYA générée en trois mises en scène.</p>
+  <p style="margin-top:12px;color:var(--soft)">Contenus, visuels produits, campagnes Meta et emailing, montage vidéo : l'IA est dans mon process de création. Ici, le meuble vasque Padoda en teck et cannage, mis en scène dans quatre intérieurs générés par IA.</p>
   <div class="photos">
-   <figure><img src="img/jaya-1.jpg" alt="Chaise JAYA dans une pièce voûtée"><figcaption>Vue produit</figcaption></figure>
-   <figure><img src="img/jaya-2.jpg" alt="Main sur le dossier de la chaise JAYA"><figcaption>Détail matière</figcaption></figure>
-   <figure><img src="img/jaya-3.jpg" alt="Femme posant la main sur la chaise JAYA"><figcaption>Scène lifestyle</figcaption></figure>
+   <figure><img src="img/padoda-2.jpg" alt="Meuble vasque Padoda suspendu sous un miroir en teck, dans une salle de bains claire"><figcaption>Vue d'ensemble</figcaption></figure>
+   <figure><img src="img/padoda-1.jpg" alt="Meuble Padoda vu de haut, tiroir en cannage ouvert"><figcaption>Rangement</figcaption></figure>
+   <figure><img src="img/padoda-3.jpg" alt="Vasque en pierre posée sur le meuble Padoda, serviettes et mur de briques"><figcaption>Détail matière</figcaption></figure>
+   <figure><img src="img/padoda-4.jpg" alt="Meuble Padoda dans une salle de bains loft avec briques et voilages"><figcaption>Autre ambiance</figcaption></figure>
   </div>
  </section>
 
@@ -288,7 +289,7 @@ footer{text-align:center;color:#fff;font-size:14px;padding:0 16px 30px}
    <div class="pill"><b>2017</b><span>DUT Gestion des entreprises · IUT de La Réunion, en alternance</span></div>
    <div class="pill"><b>2015</b><span>Baccalauréat scientifique, option Sciences de l'ingénieur</span></div>
   </div>
-  <div class="tools"><span class="k">Claude Code</span><span class="k">Claude</span><span class="k">Cowork</span><span>ChatGPT</span><span>Zapier</span><span>Glide</span><span>Vercel</span><span>Meta Business</span><span>Google Ads</span><span>Brevo</span><span>WooCommerce</span><span>Shopify</span><span>Canva</span><span>Lightroom</span><span>CapCut</span><span>Sellsy</span><span>Trello</span><span>Google Workspace</span></div>
+  <div class="tools"><span class="k">Claude Code</span><span class="k">Claude</span><span class="k">Cowork</span><span class="k">Claude Design</span><span>Gemini</span><span>ElevenLabs</span><span>ChatGPT</span><span>Zapier</span><span>Glide</span><span>Vercel</span><span>Meta Business</span><span>Google Ads</span><span>Brevo</span><span>WooCommerce</span><span>Shopify</span><span>Canva</span><span>Lightroom</span><span>CapCut</span><span>Sellsy</span><span>Trello</span><span>Google Workspace</span></div>
  </section>
 
  <section class="card wide contact" id="contact">
@@ -314,7 +315,7 @@ const works=[
  {t:'Social media Meta',d:'Posts, campagnes et storytelling produit.',img:'meta-3.jpg'},
  {t:'Site web',d:'dimexoi.fr, SEO et GEO, construit avec Claude Code.',img:'dimexoi-site.jpg'},
  {t:'Campagnes emailing',d:'Newsletters et relances sur Brevo.',tile:'Emailing<small>Brevo</small>',w:1},
- {t:'Création IA & vidéo',d:'Visuels produits, montage vidéo.',img:'jaya-2.jpg'},
+ {t:'Création IA & vidéo',d:'Visuels produits, montage vidéo.',img:'padoda-3.jpg'},
  {t:'Outils sur mesure',d:'Simulateur 3D et SaaS interne Kokpit.',img:'simulateur-cuisine.jpg'}
 ];
 document.getElementById('works').innerHTML=works.map(w=>`<div><div class="pic${w.w?' w':''}">${w.img?`<img src="img/${w.img}" alt="">`:w.tile}</div><h3>${w.t}</h3><p>${w.d}</p></div>`).join('');
