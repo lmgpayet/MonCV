@@ -160,6 +160,44 @@ h1 .s{position:absolute;left:14%;bottom:-.5em;font-size:.72em;transform:rotate(-
 .contact .btn.ghost{background:transparent;color:#fff!important}
 @media(max-width:700px){.contact{grid-template-columns:1fr}.contact img{max-width:200px}}
 footer{text-align:center;color:#fff;font-size:14px;padding:0 16px 30px}
+
+/* ---------- animations ---------- */
+@media (prefers-reduced-motion:no-preference){
+ @keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+ @keyframes write{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+ @keyframes spin{to{transform:rotate(360deg)}}
+ @keyframes float{50%{transform:translateY(-10px)}}
+ @keyframes pulse{0%{box-shadow:0 0 0 0 #3c8a2a88}70%{box-shadow:0 0 0 9px #3c8a2a00}100%{box-shadow:0 0 0 0 #3c8a2a00}}
+ @keyframes rise{from{opacity:0;transform:translateY(40px) scale(.97)}to{opacity:1;transform:none}}
+ .hero .arch{animation:rise .9s cubic-bezier(.2,.7,.2,1) both,float 6s ease-in-out 1.2s infinite}
+ .hero .hi{animation:up .6s .15s both}
+ h1 .l{display:inline-block;animation:up .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.25s + var(--i)*.05s)}
+ h1 .s{animation:write 1.1s .95s ease-out both}
+ .hero .role{animation:up .6s 1.1s both}
+ .hero .pitch{animation:up .6s 1.25s both}
+ .hero .ctas{animation:up .6s 1.4s both}
+ .hero .meta{animation:up .6s 1.55s both}
+ .meta .open::before{animation:pulse 2s infinite}
+ .ast{animation:spin 14s linear infinite}
+ .js .rv{opacity:0;transform:translateY(36px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+ .js .rv.in{opacity:1;transform:none}
+ .js .rv .why>div,.js .rv .proj,.js .rv .works>div,.js .rv .photos figure,.js .rv .pill{opacity:0;transform:translateY(20px);transition:opacity .6s,transform .6s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--d,0)*90ms + .15s)}
+ .js .rv.in .why>div,.js .rv.in .proj,.js .rv.in .works>div,.js .rv.in .photos figure,.js .rv.in .pill{opacity:1;transform:none}
+ .btn{transition:transform .2s,box-shadow .2s}
+ .btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px #1f2c4d40}
+ nav a:not(.btn){background:linear-gradient(var(--wine),var(--wine)) left bottom/0 2px no-repeat;transition:background-size .3s}
+ nav a:not(.btn):hover{background-size:100% 2px}
+ .proj{transition:transform .3s,box-shadow .3s}
+ .proj:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:0 14px 28px #1f2c4d33}
+ .proj .shot img,.proj .shot video,.pic img,.photos img,.feed img,.browser img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+ .proj:hover .shot img,.proj:hover .shot video,.pic:hover img,.photos figure:hover img,.feed img:hover,.browser:hover img{transform:scale(1.05)}
+ .photos figure,.feed,.browser{overflow:hidden}
+ .why>div{transition:transform .3s,background .3s}
+ .why>div:hover{transform:translateY(-4px);background:#2a3a63}
+ .tools span{transition:transform .2s,background .2s,color .2s}
+ .tools span:hover{transform:translateY(-3px) rotate(-2deg);background:var(--wine);color:#fff}
+ .figs b{font-variant-numeric:tabular-nums}
+}
 </style>
 </head>
 <body>
@@ -176,7 +214,7 @@ footer{text-align:center;color:#fff;font-size:14px;padding:0 16px 30px}
   <img class="arch" src="img/avatar.jpg" alt="Avatar 3D de Laurence Payet, un ordinateur rose dans les mains">
   <div>
    <p class="hi">Bonjour, moi c'est</p>
-   <h1>Laurence <span class="s">Payet</span></h1>
+   <h1 aria-label="Laurence Payet"><span aria-hidden="true"><span class="l" style="--i:0">L</span><span class="l" style="--i:1">a</span><span class="l" style="--i:2">u</span><span class="l" style="--i:3">r</span><span class="l" style="--i:4">e</span><span class="l" style="--i:5">n</span><span class="l" style="--i:6">c</span><span class="l" style="--i:7">e</span></span> <span class="s" aria-hidden="true">Payet</span></h1>
    <p class="role">Responsable marketing &amp; développement</p>
    <p class="pitch">Je pilote le marketing d'une enseigne de A à Z, et je <b>code moi-même les outils</b> qui lui amènent des clients : site e-commerce, simulateur 3D, SaaS interne.</p>
    <div class="ctas"><a class="btn wine" href="#contact">Me contacter</a><a class="btn ghost" href="#labo">Voir mes projets</a></div>
@@ -332,6 +370,19 @@ const lab=[
 ];
 document.getElementById('lab').innerHTML=lab.map(p=>`<article class="proj${p.big?' big':''}"><div class="shot">${p.video?`<video src="img/${p.video}" poster="img/${p.img}" autoplay muted loop playsinline aria-label="Animation de ${p.n}"></video>`:`<img src="img/${p.img}" alt="Aperçu de ${p.n}"${p.pos?` style="object-position:${p.pos}"`:''}>`}</div><div class="t"><span class="tag">${p.tag}</span><h3>${p.n}</h3><p>${p.d}</p>${p.url?`<a href="${p.url}">Voir le projet</a>`:'<span class="tag" style="color:var(--soft)">Usage privé</span>'}</div></article>`).join('');
 if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('.proj video').forEach(v=>{v.removeAttribute('autoplay');v.pause()});
+}
+
+{
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!calm&&'IntersectionObserver' in window){
+ document.documentElement.classList.add('js');
+ const cards=[...document.querySelectorAll('main>.card:not(.hero)')];
+ cards.forEach(c=>{c.classList.add('rv');c.querySelectorAll('.why>div,.proj,.works>div,.photos figure,.pill').forEach((e,i)=>e.style.setProperty('--d',i))});
+ const count=el=>{const t=el.textContent,m=t.match(/(\D*)(\d+)(.*)/);if(!m)return;const n=+m[2],t0=performance.now(),d=1400;
+  const step=now=>{const k=Math.min(1,(now-t0)/d),e=1-(1-k)**3;el.textContent=m[1]+Math.round(n*e)+m[3];if(k<1)requestAnimationFrame(step)};el.textContent=m[1]+'0'+m[3];requestAnimationFrame(step)};
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('.figs b').forEach(count);io.unobserve(e.target)}),{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+ cards.forEach(c=>io.observe(c));
+}
 }
 </script>
 </body>
