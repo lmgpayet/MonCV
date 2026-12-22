@@ -1,6 +1,8 @@
 # Brief Claude Code : portfolio-CV de Laurence Payet
 
 > À donner tel quel à Claude Code, ouvert à la racine du dépôt `MonCV`.
+>
+> **Mise à jour :** `portfolio/index.html` a été refait selon ce brief, avec en plus une section « Le labo » (8 projets Vercel), un bloc « Pourquoi moi » et des appels à l'action de recrutement. Ce brief sert désormais de référence pour les prochaines retouches.
 
 ## Objectif
 
