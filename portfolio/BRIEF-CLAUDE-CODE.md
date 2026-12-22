@@ -68,19 +68,19 @@ Inspiration : media kit de « social media manager ». Des cartes blanches posé
 
 ### Marques (toutes au sein du Groupe ALDAM)
 
-**Accompagnées au quotidien** (6) :
+**Marques que j'ai accompagnées** (6) :
 DIMEXOI · Bois d'Orient · CHR Discount OI · poterie.re · Basalt Invest · Bois Langka
 
 **Missions ponctuelles** (4) :
 Cœur d'Acier · Addario Cuisines · Star Literie · Raumplus Réunion
 
-Mon travail porte **principalement sur DIMEXOI et Bois d'Orient** : l'étude de cas se concentre sur ces deux marques.
+**Aujourd'hui, 95 % de mon travail porte sur DIMEXOI et Bois d'Orient.** L'étude de cas se concentre sur ces deux marques, et elles passent en premier partout où les marques sont listées.
 
 ### Chiffres (bloc `.stats`)
 
 - **8 ans** d'expérience
-- **6 marques** accompagnées
-- **+4** en missions ponctuelles
+- **10 marques** du groupe accompagnées (6 suivies, 4 en missions ponctuelles)
+- **95 %** de mon temps aujourd'hui sur DIMEXOI et Bois d'Orient
 - **±30 %** de contribution mesurée au CA : reprise de l'ancien CV, à garder seulement si Laurence la confirme (voir les questions ouvertes)
 
 Retirer « 5+ sites & apps » : seul dimexoi.fr est mis en avant désormais.
@@ -107,17 +107,17 @@ Claude · Claude Code · ChatGPT · Cowork · Zapier · Glide · Canva · Lightr
 1. **Accueil** (pleine largeur)
    - « Bonjour, moi c'est » / LAURENCE / *Payet*
    - Étiquette : « RESPONSABLE MARKETING ET DÉVELOPPEMENT »
-   - Accroche : « 8 ans à accompagner les marques du groupe ALDAM, à La Réunion, principalement DIMEXOI et Bois d'Orient. Stratégie, contenus, site web et outils IA : je fais le lien entre la direction et le terrain. »
+   - Accroche : « 8 ans à accompagner les marques du groupe ALDAM, à La Réunion. Aujourd'hui, je me consacre à 95 % à DIMEXOI et Bois d'Orient. Stratégie, contenus, site web et outils IA : je fais le lien entre la direction et le terrain. »
    - Un seul bouton : dimexoi.fr
 2. **Qui suis-je ?**
    - Deux paragraphes :
      - « Responsable marketing et développement chez DIMEXOI (Groupe ALDAM) depuis 2018. »
-     - « J'accompagne au quotidien six marques du groupe et j'interviens ponctuellement sur quatre autres. Je décide, priorise et exécute, avec une appétence forte pour le no-code et l'IA. »
+     - « J'ai accompagné six marques du groupe et suis intervenue ponctuellement sur quatre autres. Aujourd'hui, 95 % de mon travail porte sur DIMEXOI et Bois d'Orient. Je décide, priorise et exécute, avec une appétence forte pour le no-code et l'IA. »
    - Le bloc de chiffres.
-   - La bande de marques : les 6 marques principales en gras, puis les 4 marques ponctuelles en plus léger, précédées de « Ponctuellement : ».
+   - La bande de marques : DIMEXOI et Bois d'Orient en premier et plus grandes, avec la mention « 95 % aujourd'hui ». Puis les 4 autres marques accompagnées en gras, et enfin les 4 marques ponctuelles en plus léger, précédées de « Ponctuellement : ».
 3. **Diplômes & outils** : les 4 pastilles de formation, le diplôme dessiné (Master 2020), les outils et le permis B.
 4. **Mon travail au quotidien** : 6 tuiles.
-   - Stratégie de marque : tuile pleine « 6 marques », sous-titre « + 4 en ponctuel »
+   - Stratégie de marque : tuile pleine « DIMEXOI × Bois d'Orient », sous-titre « 95 % de mon travail aujourd'hui »
    - Contenus & social media Meta : `meta-3.jpg`
    - Site web dimexoi.fr : tuile pleine bordeaux « dimexoi.fr », sous-titre « SEO & GEO »
    - Campagnes emailing : tuile pleine marine « Emailing », sous-titre « Brevo »
@@ -130,7 +130,7 @@ Claude · Claude Code · ChatGPT · Cowork · Zapier · Glide · Canva · Lightr
    - **03 Campagnes emailing** : bloc texte seul. `<!-- À COMPLÉTER : visuel d'une newsletter, résultat chiffré si Laurence en donne un -->`
    - **04 Kokpit** : « SaaS métier interne de pilotage et de gestion du groupe, construit avec Claude Code et Cowork. »
    - **Retirer Mama Milk** de l'étude de cas : il ira dans la section des projets perso (étape suivante).
-6. **Mes univers** : une icône dossier par marque principale.
+6. **Mes univers** : une icône dossier par marque accompagnée. Mettre DIMEXOI et Bois d'Orient en tête, avec un dossier plus foncé.
    - DIMEXOI : mobilier
    - Bois d'Orient : bois & déco
    - CHR Discount OI : CHR & pro
