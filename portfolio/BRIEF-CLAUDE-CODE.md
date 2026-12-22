@@ -87,7 +87,7 @@ Retirer « 5+ sites & apps » : seul dimexoi.fr est mis en avant désormais.
 
 ### Création avec l'IA (périmètre réel)
 
-Contenus · site web · campagnes Meta · campagnes emailing · montage vidéo · **Kokpit**, le SaaS interne (écrire « Kokpit », et non « Cockpit »)
+Contenus · site web · campagnes Meta · campagnes emailing · montage vidéo · **Kokpit**, le SaaS interne (écrire « Kokpit », et non « Cockpit ») · **simulateur 3D de cuisines**, codé en vibe coding
 
 ### Formation (de la plus récente à la plus ancienne)
 
@@ -122,13 +122,16 @@ Claude · Claude Code · ChatGPT · Cowork · Zapier · Glide · Canva · Lightr
    - Site web dimexoi.fr : tuile pleine bordeaux « dimexoi.fr », sous-titre « SEO & GEO »
    - Campagnes emailing : tuile pleine marine « Emailing », sous-titre « Brevo »
    - Montage vidéo & création IA : `jaya-2.jpg`
-   - Kokpit, SaaS interne : tuile pleine marine « Kokpit », sous-titre « pilotage groupe »
+   - Kokpit et simulateur 3D : tuile pleine marine « Kokpit + 3D », sous-titre « SaaS interne et simulateur de cuisines »
 5. **Étude de cas · DIMEXOI × Bois d'Orient** (colonne haute)
    - **01 Site web dimexoi.fr** : site vitrine et e-commerce, construit avec Claude Code, optimisé SEO et GEO.
      - Garder le cadre navigateur. Laisser `meta-1.jpg` avec la mention « Visuel provisoire » tant qu'aucune capture `img/dimexoi-site.jpg` n'existe. Si le fichier existe, l'utiliser et retirer la mention.
    - **02 Campagnes Meta** : grille `meta-1..3` + `jaya-1..3`, avec le texte actuel.
    - **03 Campagnes emailing** : bloc texte seul. `<!-- À COMPLÉTER : visuel d'une newsletter, résultat chiffré si Laurence en donne un -->`
    - **04 Kokpit** : « SaaS métier interne de pilotage et de gestion du groupe, construit avec Claude Code et Cowork. »
+   - **05 Simulateur 3D de cuisines** : « Un simulateur 3D qui permet de composer sa cuisine en ligne et qui collecte des prospects qualifiés. Conçu en vibe coding. »
+     - Bloc texte marine, puis un cadre navigateur avec `img/simulateur-cuisine.jpg` si le fichier existe. Sinon, pas d'image.
+     - `<!-- À COMPLÉTER : marque ou site qui l'héberge, lien, nombre de prospects collectés si Laurence le donne -->`
    - **Retirer Mama Milk** de l'étude de cas : il ira dans la section des projets perso (étape suivante).
 6. **Mes univers** : une icône dossier par marque accompagnée. Mettre DIMEXOI et Bois d'Orient en tête, avec un dossier plus foncé.
    - DIMEXOI : mobilier
@@ -174,4 +177,5 @@ Claude · Claude Code · ChatGPT · Cowork · Zapier · Glide · Canva · Lightr
 
 - Une **capture de dimexoi.fr**, à déposer dans `portfolio/img/dimexoi-site.jpg`.
 - Un **visuel de newsletter**, pour la partie emailing de l'étude de cas.
+- Le **simulateur 3D de cuisines** : pour quelle marque, en ligne à quelle adresse, et une capture (`portfolio/img/simulateur-cuisine.jpg`).
 - Les **projets perso** (Mama Milk, Copa, le jeu pour les neveux) : à récapituler à l'étape suivante.
